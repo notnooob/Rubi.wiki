@@ -6,7 +6,7 @@ or operating your own copy.
 |---|---|---|
 | [Using Rubi](Using-Rubi) | Everyone | Sending commands, buttons, arguments, reminders, polls, games, web lookups, what Rubi stores |
 | [Group admin guide](Group-Admin-Guide) | Group owners, admins and moderators | Adding Rubi to a group, the roles it needs, moderation, banned words, slow mode, the moderation log, turning commands off |
-| [Running Rubi](Running-Rubi) | Whoever hosts Rubi | Bot admins, admin commands, configuration, custom commands, data and backups |
+| [Running Rubi](Running-Rubi) | Whoever hosts Rubi | Installing, configuration, bot admins, admin commands, custom commands, data and backups |
 | [Command reference](Command-Reference) | Everyone | Every command with its usage, arguments, examples, who can use it and where (the same as `/help <command>`) |
 
 ## Quick start
